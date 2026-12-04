@@ -3,35 +3,7 @@
   "success": true,
   "body": [
     {
-      "displayName": "maggie",
-      "score": 5,
-      "scoreParts": [
-        {
-          "type": "number",
-          "score": 5,
-          "name": "Boss Tier"
-        },
-        {
-          "type": "number",
-          "score": 39,
-          "name": "Tier Count"
-        },
-        {
-          "type": "time",
-          "score": 1094200,
-          "name": "Game Time"
-        },
-        {
-          "type": "time",
-          "score": 431868000,
-          "name": "Submission Time"
-        }
-      ],
-      "submissionTime": -1,
-      "profile": "https://data.ninjakiwi.com/btd6/users/9fb6458bde9ffda01d428c4d0e7ab32198551eea9917893a"
-    },
-    {
-      "displayName": "mehalic=kitty",
+      "displayName": "lokeshfps",
       "score": 5,
       "scoreParts": [
         {
@@ -59,7 +31,7 @@
       "profile": "https://data.ninjakiwi.com/btd6/users/9fbf43d9d796aaac1c41de4e5e7be672cc511aeacc138a39"
     },
     {
-      "displayName": "kitty",
+      "displayName": "loki btd6 real",
       "score": 5,
       "scoreParts": [
         {
@@ -143,7 +115,7 @@
       "profile": "https://data.ninjakiwi.com/btd6/users/9ce9118fd796faf610478f4a5a71e2769d014fe9cd43893f"
     },
     {
-      "displayName": "Loki BTD6 Real",
+      "displayName": "Loki BTD6 Fake",
       "score": 5,
       "scoreParts": [
         {
@@ -701,6 +673,34 @@
       ],
       "submissionTime": -1,
       "profile": "https://data.ninjakiwi.com/btd6/users/9fb6178fd691f0a4184ad9490d20b27e9d5249bd9d42de6a"
+    },
+    {
+      "displayName": "Player",
+      "score": 5,
+      "scoreParts": [
+        {
+          "type": "number",
+          "score": 5,
+          "name": "Boss Tier"
+        },
+        {
+          "type": "number",
+          "score": 49,
+          "name": "Tier Count"
+        },
+        {
+          "type": "time",
+          "score": 1488100,
+          "name": "Game Time"
+        },
+        {
+          "type": "time",
+          "score": 245886000,
+          "name": "Submission Time"
+        }
+      ],
+      "submissionTime": -1,
+      "profile": "https://data.ninjakiwi.com/btd6/users/9fee178cdec5aaa710408c4b5d26b073c5511fba9618893b"
     }
   ],
   "model": {
