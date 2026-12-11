@@ -3,29 +3,6 @@
   "success": true,
   "body": [
     {
-      "displayName": "jensen huang",
-      "score": 5,
-      "scoreParts": [
-        {
-          "type": "number",
-          "score": 5,
-          "name": "Boss Tier"
-        },
-        {
-          "type": "time",
-          "score": 77083,
-          "name": "Least Cash"
-        },
-        {
-          "type": "time",
-          "score": 345617000,
-          "name": "Game Time"
-        }
-      ],
-      "submissionTime": -1,
-      "profile": "https://data.ninjakiwi.com/btd6/users/9fb6458bde9ffda01d428c4d0e7ab32198551eea9917893a"
-    },
-    {
       "displayName": "Gone",
       "score": 5,
       "scoreParts": [
@@ -576,6 +553,29 @@
       ],
       "submissionTime": -1,
       "profile": "https://data.ninjakiwi.com/btd6/users/9fb616ded997aaa01c43884d0a7ab4249e571aea9b438e69"
+    },
+    {
+      "displayName": "Aharonson056",
+      "score": 5,
+      "scoreParts": [
+        {
+          "type": "number",
+          "score": 5,
+          "name": "Boss Tier"
+        },
+        {
+          "type": "time",
+          "score": 108183,
+          "name": "Least Cash"
+        },
+        {
+          "type": "time",
+          "score": 291656000,
+          "name": "Game Time"
+        }
+      ],
+      "submissionTime": -1,
+      "profile": "https://data.ninjakiwi.com/btd6/users/9fbc1ed8d69efda71a1389190920b423cd054eb9cd19df3f"
     }
   ],
   "model": {

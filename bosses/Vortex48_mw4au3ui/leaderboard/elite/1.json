@@ -49,29 +49,6 @@
       "profile": "https://data.ninjakiwi.com/btd6/users/9ce942dedd93a8a61e13871f5b7be77ec8054beacc428e31"
     },
     {
-      "displayName": "jensen huang",
-      "score": 5,
-      "scoreParts": [
-        {
-          "type": "number",
-          "score": 5,
-          "name": "Boss Tier"
-        },
-        {
-          "type": "time",
-          "score": 192767,
-          "name": "Least Cash"
-        },
-        {
-          "type": "time",
-          "score": 431639000,
-          "name": "Game Time"
-        }
-      ],
-      "submissionTime": -1,
-      "profile": "https://data.ninjakiwi.com/btd6/users/9fb6458bde9ffda01d428c4d0e7ab32198551eea9917893a"
-    },
-    {
       "displayName": "Thee Player",
       "score": 5,
       "scoreParts": [
@@ -141,7 +118,7 @@
       "profile": "https://data.ninjakiwi.com/btd6/users/9fb742dd8bc0f0f31c1787190b72e222c50d19e99d458d3a"
     },
     {
-      "displayName": "Loki BTD6 Fake",
+      "displayName": "SGB Goon",
       "score": 5,
       "scoreParts": [
         {
@@ -576,6 +553,29 @@
       ],
       "submissionTime": -1,
       "profile": "https://data.ninjakiwi.com/btd6/users/9fbc45d88ac3aaa349148b195820e3769a071dbdca17d06e"
+    },
+    {
+      "displayName": "Jack Mobile",
+      "score": 5,
+      "scoreParts": [
+        {
+          "type": "number",
+          "score": 5,
+          "name": "Boss Tier"
+        },
+        {
+          "type": "time",
+          "score": 382850,
+          "name": "Least Cash"
+        },
+        {
+          "type": "time",
+          "score": 331160000,
+          "name": "Game Time"
+        }
+      ],
+      "submissionTime": -1,
+      "profile": "https://data.ninjakiwi.com/btd6/users/9fbc43d9dfc2fea41016881d0974b074cb5618b59a10dd3d"
     }
   ],
   "model": {

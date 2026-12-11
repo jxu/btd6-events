@@ -363,7 +363,7 @@
       "profile": "https://data.ninjakiwi.com/btd6/users/9fbe448dde9ff8f311468d4a5725e7709f521cb9cf13da6e"
     },
     {
-      "displayName": "Charlotte",
+      "displayName": "AngelBeats",
       "score": 266700,
       "scoreParts": [
         {
@@ -399,7 +399,7 @@
       "profile": "https://data.ninjakiwi.com/btd6/users/9fb61e828cc0fff11c178e485d73e377cf001ce99746dc3b"
     },
     {
-      "displayName": "Retired",
+      "displayName": "Flowery",
       "score": 268117,
       "scoreParts": [
         {
@@ -669,24 +669,6 @@
       "profile": "https://data.ninjakiwi.com/btd6/users/9fb81e83db93fcf74b11874b5a75e174cb071fe8cc45de6c"
     },
     {
-      "displayName": "Beast666",
-      "score": 285450,
-      "scoreParts": [
-        {
-          "type": "time",
-          "score": 285450,
-          "name": "Game Time"
-        },
-        {
-          "type": "time",
-          "score": 329283000,
-          "name": "Time after event start"
-        }
-      ],
-      "submissionTime": -1,
-      "profile": "https://data.ninjakiwi.com/btd6/users/9fb61fdfda93adf71916da4f5977b0709d574be8cf41d16b"
-    },
-    {
       "displayName": "MyboGamer",
       "score": 285950,
       "scoreParts": [
@@ -901,6 +883,24 @@
       ],
       "submissionTime": -1,
       "profile": "https://data.ninjakiwi.com/btd6/users/9fb844dfdb93aaa44a40d94a5f75b323c5034bbe9913db6a"
+    },
+    {
+      "displayName": "George",
+      "score": 298517,
+      "scoreParts": [
+        {
+          "type": "time",
+          "score": 298517,
+          "name": "Game Time"
+        },
+        {
+          "type": "time",
+          "score": 331720000,
+          "name": "Time after event start"
+        }
+      ],
+      "submissionTime": -1,
+      "profile": "https://data.ninjakiwi.com/btd6/users/9fbc108ad897f1a4104286425722ef739f034eea9b13d130"
     }
   ],
   "model": {

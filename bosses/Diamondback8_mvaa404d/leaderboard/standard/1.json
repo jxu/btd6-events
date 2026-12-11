@@ -31,7 +31,7 @@
       "profile": "https://data.ninjakiwi.com/btd6/users/9cec1fd98c93adf01e1088185f22b324ca5649e89c41de30"
     },
     {
-      "displayName": "loki btd6 real",
+      "displayName": "aria",
       "score": 5,
       "scoreParts": [
         {
@@ -225,34 +225,6 @@
       ],
       "submissionTime": -1,
       "profile": "https://data.ninjakiwi.com/btd6/users/9fbf43d9d796aaac1c41de4e5e7be672cc511aeacc138a39"
-    },
-    {
-      "displayName": "jensen huang",
-      "score": 5,
-      "scoreParts": [
-        {
-          "type": "number",
-          "score": 5,
-          "name": "Boss Tier"
-        },
-        {
-          "type": "number",
-          "score": 23,
-          "name": "Tier Count"
-        },
-        {
-          "type": "time",
-          "score": 1357200,
-          "name": "Game Time"
-        },
-        {
-          "type": "time",
-          "score": 101424000,
-          "name": "Submission Time"
-        }
-      ],
-      "submissionTime": -1,
-      "profile": "https://data.ninjakiwi.com/btd6/users/9fb6458bde9ffda01d428c4d0e7ab32198551eea9917893a"
     },
     {
       "displayName": "mengjy05",
@@ -701,6 +673,34 @@
       ],
       "submissionTime": -1,
       "profile": "https://data.ninjakiwi.com/btd6/users/9fbe17d8d797ffa21f1087435f77e576ca521ceacc148d6a"
+    },
+    {
+      "displayName": "dlugi",
+      "score": 5,
+      "scoreParts": [
+        {
+          "type": "number",
+          "score": 5,
+          "name": "Boss Tier"
+        },
+        {
+          "type": "number",
+          "score": 27,
+          "name": "Tier Count"
+        },
+        {
+          "type": "time",
+          "score": 994900,
+          "name": "Game Time"
+        },
+        {
+          "type": "time",
+          "score": 144078000,
+          "name": "Submission Time"
+        }
+      ],
+      "submissionTime": -1,
+      "profile": "https://data.ninjakiwi.com/btd6/users/9ced158edd95a8a44e4b874e5677e676cd561cbf9f178c6a"
     }
   ],
   "model": {
