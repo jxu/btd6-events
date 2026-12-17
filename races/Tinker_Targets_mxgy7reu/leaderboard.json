@@ -3,17 +3,71 @@
   "success": true,
   "body": [
     {
-      "displayName": "StarX",
-      "score": 119100,
+      "displayName": "Dawid",
+      "score": 114150,
       "scoreParts": [
         {
           "type": "time",
-          "score": 119100,
+          "score": 114150,
           "name": "Game Time"
         },
         {
           "type": "time",
-          "score": 16915000,
+          "score": 315061000,
+          "name": "Time after event start"
+        }
+      ],
+      "submissionTime": -1,
+      "profile": "https://data.ninjakiwi.com/btd6/users/9fbc44d8dd97fbf64c11871e0e27e7249d5215bb9914de31"
+    },
+    {
+      "displayName": "SdEE SpeedRUN%",
+      "score": 114400,
+      "scoreParts": [
+        {
+          "type": "time",
+          "score": 114400,
+          "name": "Game Time"
+        },
+        {
+          "type": "time",
+          "score": 255499000,
+          "name": "Time after event start"
+        }
+      ],
+      "submissionTime": -1,
+      "profile": "https://data.ninjakiwi.com/btd6/users/9fbb12deda93f1f01d4a891f5e76e5719e0348e89742df69"
+    },
+    {
+      "displayName": "hyper*",
+      "score": 114433,
+      "scoreParts": [
+        {
+          "type": "time",
+          "score": 114433,
+          "name": "Game Time"
+        },
+        {
+          "type": "time",
+          "score": 188522000,
+          "name": "Time after event start"
+        }
+      ],
+      "submissionTime": -1,
+      "profile": "https://data.ninjakiwi.com/btd6/users/9cb813d88d9ffaa44d45da435f76b576cc0d1dbb9816d139"
+    },
+    {
+      "displayName": "StarX",
+      "score": 114883,
+      "scoreParts": [
+        {
+          "type": "time",
+          "score": 114883,
+          "name": "Game Time"
+        },
+        {
+          "type": "time",
+          "score": 140983000,
           "name": "Time after event start"
         }
       ],
@@ -21,89 +75,143 @@
       "profile": "https://data.ninjakiwi.com/btd6/users/9fb943dd8ac7fda44a178e425c7be3719a5218bd9c11dc6e"
     },
     {
-      "displayName": "sometimesbored",
-      "score": 123517,
+      "displayName": "tsp",
+      "score": 115767,
       "scoreParts": [
         {
           "type": "time",
-          "score": 123517,
+          "score": 115767,
           "name": "Game Time"
         },
         {
           "type": "time",
-          "score": 17030000,
+          "score": 257092000,
           "name": "Time after event start"
         }
       ],
       "submissionTime": -1,
-      "profile": "https://data.ninjakiwi.com/btd6/users/9ce9108cd7c2fba51c1188195d77e026cb0118b9c816d16a"
+      "profile": "https://data.ninjakiwi.com/btd6/users/9ced108c8e93faa54b46da4d5626b723cd004eeacd10de3d"
     },
     {
-      "displayName": "ZZZhOU",
-      "score": 139100,
+      "displayName": "not KLTD1234",
+      "score": 115867,
       "scoreParts": [
         {
           "type": "time",
-          "score": 139100,
+          "score": 115867,
           "name": "Game Time"
         },
         {
           "type": "time",
-          "score": 11182000,
+          "score": 27197000,
           "name": "Time after event start"
         }
       ],
       "submissionTime": -1,
-      "profile": "https://data.ninjakiwi.com/btd6/users/9fba138b8a94ffa51b4a88190e22b273ca0c4eef9742d831"
+      "profile": "https://data.ninjakiwi.com/btd6/users/9ced11d9df93faa44e40864e0d7bb776ce054fea9914d16e"
     },
     {
-      "displayName": "the law",
-      "score": 139800,
+      "displayName": "320 elo kurwa",
+      "score": 116117,
       "scoreParts": [
         {
           "type": "time",
-          "score": 139800,
+          "score": 116117,
           "name": "Game Time"
         },
         {
           "type": "time",
-          "score": 13536000,
+          "score": 342669000,
           "name": "Time after event start"
         }
       ],
       "submissionTime": -1,
-      "profile": "https://data.ninjakiwi.com/btd6/users/9cea178cdd92fba71b148e190d20e1759f561ebeca18de69"
+      "profile": "https://data.ninjakiwi.com/btd6/users/9fb7458fd794aba51817884d5e72e472ca031de99f14d83b"
     },
     {
-      "displayName": "TomaZz   -_-",
-      "score": 144900,
+      "displayName": "Janky",
+      "score": 116533,
       "scoreParts": [
         {
           "type": "time",
-          "score": 144900,
+          "score": 116533,
           "name": "Game Time"
         },
         {
           "type": "time",
-          "score": 16339000,
+          "score": 333727000,
           "name": "Time after event start"
         }
       ],
       "submissionTime": -1,
-      "profile": "https://data.ninjakiwi.com/btd6/users/9fbf418bde93fff61f448f485e70e224985618bd9818db6b"
+      "profile": "https://data.ninjakiwi.com/btd6/users/9fbc128c8d9ef9a01e418c4a5a27e626c8054cb89e138930"
+    },
+    {
+      "displayName": "kurwa elo 320",
+      "score": 116600,
+      "scoreParts": [
+        {
+          "type": "time",
+          "score": 116600,
+          "name": "Game Time"
+        },
+        {
+          "type": "time",
+          "score": 311709000,
+          "name": "Time after event start"
+        }
+      ],
+      "submissionTime": -1,
+      "profile": "https://data.ninjakiwi.com/btd6/users/9fb64189d890abad1a10db4a5f74e37fcc011dbc98158c3d"
+    },
+    {
+      "displayName": "stabbycat",
+      "score": 116817,
+      "scoreParts": [
+        {
+          "type": "time",
+          "score": 116817,
+          "name": "Game Time"
+        },
+        {
+          "type": "time",
+          "score": 124818000,
+          "name": "Time after event start"
+        }
+      ],
+      "submissionTime": -1,
+      "profile": "https://data.ninjakiwi.com/btd6/users/9fbd17d8d89ffca61f1787485a26b37e9a0d48bb96148e3d"
+    },
+    {
+      "displayName": "Flubberman3",
+      "score": 116850,
+      "scoreParts": [
+        {
+          "type": "time",
+          "score": 116850,
+          "name": "Game Time"
+        },
+        {
+          "type": "time",
+          "score": 300193000,
+          "name": "Time after event start"
+        }
+      ],
+      "submissionTime": -1,
+      "profile": "https://data.ninjakiwi.com/btd6/users/9fb91e8dd7c2fbf749148e180a21ef7f99044cea9d128b6b"
     },
     {
       "displayName": "Slerf",
-      "score": 147633,
+      "score": 116883,
       "scoreParts": [
         {
           "type": "time",
-          "score": 147633,
+          "score": 116883,
           "name": "Game Time"
         },
         {
           "type": "time",
-          "score": 14758000,
+          "score": 172282000,
           "name": "Time after event start"
         }
       ],
@@ -111,89 +219,575 @@
       "profile": "https://data.ninjakiwi.com/btd6/users/9fbf138c8bc3f9a51f178b1d5971e175ce0118beca45db6a"
     },
     {
-      "displayName": "ShiCheng",
-      "score": 148650,
+      "displayName": "www",
+      "score": 116900,
       "scoreParts": [
         {
           "type": "time",
-          "score": 148650,
+          "score": 116900,
           "name": "Game Time"
         },
         {
           "type": "time",
-          "score": 2706000,
+          "score": 287503000,
           "name": "Time after event start"
         }
       ],
       "submissionTime": -1,
-      "profile": "https://data.ninjakiwi.com/btd6/users/9fb616ded997aaa01c43884d0a7ab4249e571aea9b438e69"
+      "profile": "https://data.ninjakiwi.com/btd6/users/9fb91e8ade94fef31e4ad94c5c74e325ca0c4ebf98148c38"
     },
     {
-      "displayName": "Imfowler",
-      "score": 150783,
+      "displayName": "usernone",
+      "score": 116917,
       "scoreParts": [
         {
           "type": "time",
-          "score": 150783,
+          "score": 116917,
           "name": "Game Time"
         },
         {
           "type": "time",
-          "score": 3850000,
+          "score": 304769000,
           "name": "Time after event start"
         }
       ],
       "submissionTime": -1,
-      "profile": "https://data.ninjakiwi.com/btd6/users/9fb6178cdfc3aff14e148f1a0b73e6709d5614ef9f118d3c"
+      "profile": "https://data.ninjakiwi.com/btd6/users/9fbb168a8dc4f0a61e108a425976e523ce524feaca45dc39"
     },
     {
-      "displayName": "aWilo_",
-      "score": 151683,
+      "displayName": "DanceGO",
+      "score": 117100,
       "scoreParts": [
         {
           "type": "time",
-          "score": 151683,
+          "score": 117100,
           "name": "Game Time"
         },
         {
           "type": "time",
-          "score": 9430000,
+          "score": 319670000,
           "name": "Time after event start"
         }
       ],
       "submissionTime": -1,
-      "profile": "https://data.ninjakiwi.com/btd6/users/9ceb41df8c9ef1f31c40de180b27e372c9044ce99645d86b"
+      "profile": "https://data.ninjakiwi.com/btd6/users/9fb6178ada95afac1c44874b5c71e1219a0c1bbac816dd31"
     },
     {
-      "displayName": "AdenMG",
-      "score": 151850,
+      "displayName": "Rorschach",
+      "score": 117200,
       "scoreParts": [
         {
           "type": "time",
-          "score": 151850,
+          "score": 117200,
           "name": "Game Time"
         },
         {
           "type": "time",
-          "score": 7496000,
+          "score": 213174000,
           "name": "Time after event start"
         }
       ],
       "submissionTime": -1,
-      "profile": "https://data.ninjakiwi.com/btd6/users/9ceb16d88e97aba61d10dd480e73ef25cb0449bfca11df3d"
+      "profile": "https://data.ninjakiwi.com/btd6/users/9fba1382d6c7fca14d40dc4e0b76e524c4004cb99f15d86b"
+    },
+    {
+      "displayName": "sometimesbored",
+      "score": 117217,
+      "scoreParts": [
+        {
+          "type": "time",
+          "score": 117217,
+          "name": "Game Time"
+        },
+        {
+          "type": "time",
+          "score": 73880000,
+          "name": "Time after event start"
+        }
+      ],
+      "submissionTime": -1,
+      "profile": "https://data.ninjakiwi.com/btd6/users/9ce9108cd7c2fba51c1188195d77e026cb0118b9c816d16a"
+    },
+    {
+      "displayName": "IMichroMatic",
+      "score": 117250,
+      "scoreParts": [
+        {
+          "type": "time",
+          "score": 117250,
+          "name": "Game Time"
+        },
+        {
+          "type": "time",
+          "score": 157994000,
+          "name": "Time after event start"
+        }
+      ],
+      "submissionTime": -1,
+      "profile": "https://data.ninjakiwi.com/btd6/users/9fb844838bc0abf71840de480972b570990d48ed9812dc69"
+    },
+    {
+      "displayName": "CherriStars",
+      "score": 117300,
+      "scoreParts": [
+        {
+          "type": "time",
+          "score": 117300,
+          "name": "Game Time"
+        },
+        {
+          "type": "time",
+          "score": 124178000,
+          "name": "Time after event start"
+        }
+      ],
+      "submissionTime": -1,
+      "profile": "https://data.ninjakiwi.com/btd6/users/9fb6438bd9c3fcf01e45dc480b75e771c8501bb49f45da30"
+    },
+    {
+      "displayName": "Niko",
+      "score": 117383,
+      "scoreParts": [
+        {
+          "type": "time",
+          "score": 117383,
+          "name": "Game Time"
+        },
+        {
+          "type": "time",
+          "score": 276100000,
+          "name": "Time after event start"
+        }
+      ],
+      "submissionTime": -1,
+      "profile": "https://data.ninjakiwi.com/btd6/users/9fee428e8b95aaa01c40861e5b27b521c50119ba9f46d83d"
+    },
+    {
+      "displayName": "iSlester",
+      "score": 117417,
+      "scoreParts": [
+        {
+          "type": "time",
+          "score": 117417,
+          "name": "Game Time"
+        },
+        {
+          "type": "time",
+          "score": 63966000,
+          "name": "Time after event start"
+        }
+      ],
+      "submissionTime": -1,
+      "profile": "https://data.ninjakiwi.com/btd6/users/9fbc1f88db91fba51e178d4a0b21ef75c8561db5cf46d039"
+    },
+    {
+      "displayName": "YtseJam",
+      "score": 117450,
+      "scoreParts": [
+        {
+          "type": "time",
+          "score": 117450,
+          "name": "Game Time"
+        },
+        {
+          "type": "time",
+          "score": 108302000,
+          "name": "Time after event start"
+        }
+      ],
+      "submissionTime": -1,
+      "profile": "https://data.ninjakiwi.com/btd6/users/9ce941d9ddc2afa3494a8f495d70e77f98071ebacc118b6a"
+    },
+    {
+      "displayName": "Momslayer",
+      "score": 117533,
+      "scoreParts": [
+        {
+          "type": "time",
+          "score": 117533,
+          "name": "Game Time"
+        },
+        {
+          "type": "time",
+          "score": 123762000,
+          "name": "Time after event start"
+        }
+      ],
+      "submissionTime": -1,
+      "profile": "https://data.ninjakiwi.com/btd6/users/9fbb13dfdb9ffcf61044db1d5d76e324c9514cb89a15df69"
+    },
+    {
+      "displayName": "Rixia",
+      "score": 117633,
+      "scoreParts": [
+        {
+          "type": "time",
+          "score": 117633,
+          "name": "Game Time"
+        },
+        {
+          "type": "time",
+          "score": 210528000,
+          "name": "Time after event start"
+        }
+      ],
+      "submissionTime": -1,
+      "profile": "https://data.ninjakiwi.com/btd6/users/9fb916828e9ef0f71a168e1f5b76b2759a061de9cd428b69"
+    },
+    {
+      "displayName": "chocbox",
+      "score": 117917,
+      "scoreParts": [
+        {
+          "type": "time",
+          "score": 117917,
+          "name": "Game Time"
+        },
+        {
+          "type": "time",
+          "score": 200436000,
+          "name": "Time after event start"
+        }
+      ],
+      "submissionTime": -1,
+      "profile": "https://data.ninjakiwi.com/btd6/users/9ced1583db93a8f74e11db4b097bb27ecb0018e998438e6d"
+    },
+    {
+      "displayName": "45",
+      "score": 118217,
+      "scoreParts": [
+        {
+          "type": "time",
+          "score": 118217,
+          "name": "Game Time"
+        },
+        {
+          "type": "time",
+          "score": 331400000,
+          "name": "Time after event start"
+        }
+      ],
+      "submissionTime": -1,
+      "profile": "https://data.ninjakiwi.com/btd6/users/9fb8468b8b93adf61f438e1a577ab47e9a054ce9cd41db69"
+    },
+    {
+      "displayName": "exephur",
+      "score": 118400,
+      "scoreParts": [
+        {
+          "type": "time",
+          "score": 118400,
+          "name": "Game Time"
+        },
+        {
+          "type": "time",
+          "score": 341593000,
+          "name": "Time after event start"
+        }
+      ],
+      "submissionTime": -1,
+      "profile": "https://data.ninjakiwi.com/btd6/users/9ced158ad6c5faf64d408e1e5f22b424cd0148b99a46d96e"
+    },
+    {
+      "displayName": "SBfantongtong",
+      "score": 118550,
+      "scoreParts": [
+        {
+          "type": "time",
+          "score": 118550,
+          "name": "Game Time"
+        },
+        {
+          "type": "time",
+          "score": 271796000,
+          "name": "Time after event start"
+        }
+      ],
+      "submissionTime": -1,
+      "profile": "https://data.ninjakiwi.com/btd6/users/9fb61783d697f8a01d448b4e0c7bee259a054ce99e17d969"
+    },
+    {
+      "displayName": "tlhfwg",
+      "score": 118933,
+      "scoreParts": [
+        {
+          "type": "time",
+          "score": 118933,
+          "name": "Game Time"
+        },
+        {
+          "type": "time",
+          "score": 342811000,
+          "name": "Time after event start"
+        }
+      ],
+      "submissionTime": -1,
+      "profile": "https://data.ninjakiwi.com/btd6/users/9fee17dadb96abad4c17de425e22e1219f0119e9cf44d930"
+    },
+    {
+      "displayName": "g4g9",
+      "score": 119050,
+      "scoreParts": [
+        {
+          "type": "time",
+          "score": 119050,
+          "name": "Game Time"
+        },
+        {
+          "type": "time",
+          "score": 251492000,
+          "name": "Time after event start"
+        }
+      ],
+      "submissionTime": -1,
+      "profile": "https://data.ninjakiwi.com/btd6/users/9fbb438fd997a8f31a47dd195827e6249d0d14edcf15db3d"
+    },
+    {
+      "displayName": "on my zhou til",
+      "score": 119150,
+      "scoreParts": [
+        {
+          "type": "time",
+          "score": 119150,
+          "name": "Game Time"
+        },
+        {
+          "type": "time",
+          "score": 304901000,
+          "name": "Time after event start"
+        }
+      ],
+      "submissionTime": -1,
+      "profile": "https://data.ninjakiwi.com/btd6/users/9fbc178fdac3aba51a1486485a70e124cc0d1fbd9d46dd3d"
+    },
+    {
+      "displayName": "lyx",
+      "score": 121117,
+      "scoreParts": [
+        {
+          "type": "time",
+          "score": 121117,
+          "name": "Game Time"
+        },
+        {
+          "type": "time",
+          "score": 345771000,
+          "name": "Time after event start"
+        }
+      ],
+      "submissionTime": -1,
+      "profile": "https://data.ninjakiwi.com/btd6/users/9fb6458f8991f9a11d16db185b27e021cb551ebfcc45d03a"
+    },
+    {
+      "displayName": "magemagical",
+      "score": 121950,
+      "scoreParts": [
+        {
+          "type": "time",
+          "score": 121950,
+          "name": "Game Time"
+        },
+        {
+          "type": "time",
+          "score": 343478000,
+          "name": "Time after event start"
+        }
+      ],
+      "submissionTime": -1,
+      "profile": "https://data.ninjakiwi.com/btd6/users/9fbe468fdec5aaf11a14dc4f5873e576995214bc9a13d03c"
+    },
+    {
+      "displayName": "Gamer101",
+      "score": 123383,
+      "scoreParts": [
+        {
+          "type": "time",
+          "score": 123383,
+          "name": "Game Time"
+        },
+        {
+          "type": "time",
+          "score": 336446000,
+          "name": "Time after event start"
+        }
+      ],
+      "submissionTime": -1,
+      "profile": "https://data.ninjakiwi.com/btd6/users/9ced1f89899efef71c45dd4f0e73b771cf501fb59619d96e"
+    },
+    {
+      "displayName": "the law",
+      "score": 124833,
+      "scoreParts": [
+        {
+          "type": "time",
+          "score": 124833,
+          "name": "Game Time"
+        },
+        {
+          "type": "time",
+          "score": 111179000,
+          "name": "Time after event start"
+        }
+      ],
+      "submissionTime": -1,
+      "profile": "https://data.ninjakiwi.com/btd6/users/9cea178cdd92fba71b148e190d20e1759f561ebeca18de69"
+    },
+    {
+      "displayName": "IMicroBad",
+      "score": 125567,
+      "scoreParts": [
+        {
+          "type": "time",
+          "score": 125567,
+          "name": "Game Time"
+        },
+        {
+          "type": "time",
+          "score": 62413000,
+          "name": "Time after event start"
+        }
+      ],
+      "submissionTime": -1,
+      "profile": "https://data.ninjakiwi.com/btd6/users/9cea10dedb9efea74a448e1d5a70e77fcd051dbc9819df6e"
+    },
+    {
+      "displayName": "Bentheman",
+      "score": 125900,
+      "scoreParts": [
+        {
+          "type": "time",
+          "score": 125900,
+          "name": "Game Time"
+        },
+        {
+          "type": "time",
+          "score": 178712000,
+          "name": "Time after event start"
+        }
+      ],
+      "submissionTime": -1,
+      "profile": "https://data.ninjakiwi.com/btd6/users/9ceb438bdc91fda51e4488495c71e57e9f574eb99d44df6e"
+    },
+    {
+      "displayName": "wellordering",
+      "score": 125983,
+      "scoreParts": [
+        {
+          "type": "time",
+          "score": 125983,
+          "name": "Game Time"
+        },
+        {
+          "type": "time",
+          "score": 342761000,
+          "name": "Time after event start"
+        }
+      ],
+      "submissionTime": -1,
+      "profile": "https://data.ninjakiwi.com/btd6/users/9fb917dede95fcac114a8f430b7bb023c5001db4c843d069"
+    },
+    {
+      "displayName": "Inactive in CT",
+      "score": 126233,
+      "scoreParts": [
+        {
+          "type": "time",
+          "score": 126233,
+          "name": "Game Time"
+        },
+        {
+          "type": "time",
+          "score": 314267000,
+          "name": "Time after event start"
+        }
+      ],
+      "submissionTime": -1,
+      "profile": "https://data.ninjakiwi.com/btd6/users/9fba1683dd97fda64c438e4d5c72e0219d0d1cb49812d169"
+    },
+    {
+      "displayName": "HypixL",
+      "score": 126417,
+      "scoreParts": [
+        {
+          "type": "time",
+          "score": 126417,
+          "name": "Game Time"
+        },
+        {
+          "type": "time",
+          "score": 313509000,
+          "name": "Time after event start"
+        }
+      ],
+      "submissionTime": -1,
+      "profile": "https://data.ninjakiwi.com/btd6/users/9ceb4488d9c3aca61e46891d5a72e17e9e0648be9b16de38"
+    },
+    {
+      "displayName": "Dart Monkey",
+      "score": 126500,
+      "scoreParts": [
+        {
+          "type": "time",
+          "score": 126500,
+          "name": "Game Time"
+        },
+        {
+          "type": "time",
+          "score": 182357000,
+          "name": "Time after event start"
+        }
+      ],
+      "submissionTime": -1,
+      "profile": "https://data.ninjakiwi.com/btd6/users/9fb846898d92aba71a4b8b180b71ee7e9a0d15ee9d158a3d"
+    },
+    {
+      "displayName": "Nya :3",
+      "score": 127083,
+      "scoreParts": [
+        {
+          "type": "time",
+          "score": 127083,
+          "name": "Game Time"
+        },
+        {
+          "type": "time",
+          "score": 142168000,
+          "name": "Time after event start"
+        }
+      ],
+      "submissionTime": -1,
+      "profile": "https://data.ninjakiwi.com/btd6/users/9fbe178edf93f9a11a11891f0a20e57e980c15b89b148d31"
+    },
+    {
+      "displayName": "Fainter >:3",
+      "score": 127083,
+      "scoreParts": [
+        {
+          "type": "time",
+          "score": 127083,
+          "name": "Game Time"
+        },
+        {
+          "type": "time",
+          "score": 341152000,
+          "name": "Time after event start"
+        }
+      ],
+      "submissionTime": -1,
+      "profile": "https://data.ninjakiwi.com/btd6/users/9fbc4189d99ef8a74e428f1e5722e771c80619efcb188a3e"
     },
     {
       "displayName": "IMicroBlankie",
-      "score": 160500,
+      "score": 127417,
       "scoreParts": [
         {
           "type": "time",
-          "score": 160500,
+          "score": 127417,
           "name": "Game Time"
         },
         {
           "type": "time",
-          "score": 3343000,
+          "score": 348888000,
           "name": "Time after event start"
         }
       ],
@@ -201,706 +795,112 @@
       "profile": "https://data.ninjakiwi.com/btd6/users/9fb84589dc9faaa649138f1f0922e771cd0318e89b11dc31"
     },
     {
-      "displayName": "Gibson",
-      "score": 162550,
+      "displayName": "Daiseu",
+      "score": 127433,
       "scoreParts": [
         {
           "type": "time",
-          "score": 162550,
+          "score": 127433,
           "name": "Game Time"
         },
         {
           "type": "time",
-          "score": 14963000,
+          "score": 334817000,
           "name": "Time after event start"
         }
       ],
       "submissionTime": -1,
-      "profile": "https://data.ninjakiwi.com/btd6/users/9fbc43dddfc5a8ac1d16881e5721e37eca504fb89610d839"
+      "profile": "https://data.ninjakiwi.com/btd6/users/9cb7438e8d94adf710408f4a5c70e624cc5519bd9614dc6c"
     },
     {
-      "displayName": "boumer",
-      "score": 162750,
+      "displayName": "TomaZz   -_-",
+      "score": 127667,
       "scoreParts": [
         {
           "type": "time",
-          "score": 162750,
+          "score": 127667,
           "name": "Game Time"
         },
         {
           "type": "time",
-          "score": 6407000,
+          "score": 211425000,
           "name": "Time after event start"
         }
       ],
       "submissionTime": -1,
-      "profile": "https://data.ninjakiwi.com/btd6/users/9fbe1f83dac2afa01c458b4c0e25e226cc574eb49d158e6a"
+      "profile": "https://data.ninjakiwi.com/btd6/users/9fbf418bde93fff61f448f485e70e224985618bd9818db6b"
     },
     {
-      "displayName": "Zzzzbaa",
-      "score": 163250,
+      "displayName": "Golf5R32",
+      "score": 127867,
       "scoreParts": [
         {
           "type": "time",
-          "score": 163250,
+          "score": 127867,
           "name": "Game Time"
         },
         {
           "type": "time",
-          "score": 2084000,
+          "score": 228681000,
           "name": "Time after event start"
         }
       ],
       "submissionTime": -1,
-      "profile": "https://data.ninjakiwi.com/btd6/users/9fb9158fd997ada64a408d1f0c26e2709d554cbc9745de31"
+      "profile": "https://data.ninjakiwi.com/btd6/users/9ced46dd8ec7f0a711408a1d5f71b374ce074eba9d41dc31"
     },
     {
-      "displayName": "secret",
-      "score": 163800,
+      "displayName": "1v1nolTTV",
+      "score": 127883,
       "scoreParts": [
         {
           "type": "time",
-          "score": 163800,
+          "score": 127883,
           "name": "Game Time"
         },
         {
           "type": "time",
-          "score": 9868000,
+          "score": 239173000,
           "name": "Time after event start"
         }
       ],
       "submissionTime": -1,
-      "profile": "https://data.ninjakiwi.com/btd6/users/9fbf1383d9c5aff319448b4d0d27e672cc571dbb9a12d03d"
+      "profile": "https://data.ninjakiwi.com/btd6/users/9ce942888dc3fead4b1189485d75e77eca014eb89f15896e"
     },
     {
-      "displayName": "Reaper Bro",
-      "score": 164817,
+      "displayName": "SuperGood",
+      "score": 128033,
       "scoreParts": [
         {
           "type": "time",
-          "score": 164817,
+          "score": 128033,
           "name": "Game Time"
         },
         {
           "type": "time",
-          "score": 10049000,
+          "score": 63346000,
           "name": "Time after event start"
         }
       ],
       "submissionTime": -1,
-      "profile": "https://data.ninjakiwi.com/btd6/users/9fb6128f8994f8ac1e148d495d27ef7fc9064eefca438e30"
+      "profile": "https://data.ninjakiwi.com/btd6/users/9fb61e828cc0fff11c178e485d73e377cf001ce99746dc3b"
     },
     {
-      "displayName": "Asikkend",
-      "score": 165100,
+      "displayName": "ShiCheng",
+      "score": 128050,
       "scoreParts": [
         {
           "type": "time",
-          "score": 165100,
+          "score": 128050,
           "name": "Game Time"
         },
         {
           "type": "time",
-          "score": 16361000,
+          "score": 32753000,
           "name": "Time after event start"
         }
       ],
       "submissionTime": -1,
-      "profile": "https://data.ninjakiwi.com/btd6/users/9cb91589da94fff61b40da1d0b7bb07fcc0d14efc816d93f"
-    },
-    {
-      "displayName": "Player",
-      "score": 166283,
-      "scoreParts": [
-        {
-          "type": "time",
-          "score": 166283,
-          "name": "Game Time"
-        },
-        {
-          "type": "time",
-          "score": 15100000,
-          "name": "Time after event start"
-        }
-      ],
-      "submissionTime": -1,
-      "profile": "https://data.ninjakiwi.com/btd6/users/9fba108cd69ff8a51147dd425674e3759d521ebe9c14896a"
-    },
-    {
-      "displayName": "Dimoploki",
-      "score": 166400,
-      "scoreParts": [
-        {
-          "type": "time",
-          "score": 166400,
-          "name": "Game Time"
-        },
-        {
-          "type": "time",
-          "score": 10773000,
-          "name": "Time after event start"
-        }
-      ],
-      "submissionTime": -1,
-      "profile": "https://data.ninjakiwi.com/btd6/users/9cb7138fdc96acac4b428f4c0e74ef70cc504cefcb138e6b"
-    },
-    {
-      "displayName": "TrippyWitch6087",
-      "score": 166717,
-      "scoreParts": [
-        {
-          "type": "time",
-          "score": 166717,
-          "name": "Game Time"
-        },
-        {
-          "type": "time",
-          "score": 17022000,
-          "name": "Time after event start"
-        }
-      ],
-      "submissionTime": -1,
-      "profile": "https://data.ninjakiwi.com/btd6/users/9ced15d98c94fdf4104b8b1d0d7bef70cd571bb9cf13d13b"
-    },
-    {
-      "displayName": "eliminatedphi",
-      "score": 167150,
-      "scoreParts": [
-        {
-          "type": "time",
-          "score": 167150,
-          "name": "Game Time"
-        },
-        {
-          "type": "time",
-          "score": 15629000,
-          "name": "Time after event start"
-        }
-      ],
-      "submissionTime": -1,
-      "profile": "https://data.ninjakiwi.com/btd6/users/9cb844dfde90adf01a448c1a5f74e024cc5018bdcc148b3e"
-    },
-    {
-      "displayName": "who",
-      "score": 167700,
-      "scoreParts": [
-        {
-          "type": "time",
-          "score": 167700,
-          "name": "Game Time"
-        },
-        {
-          "type": "time",
-          "score": 4595000,
-          "name": "Time after event start"
-        }
-      ],
-      "submissionTime": -1,
-      "profile": "https://data.ninjakiwi.com/btd6/users/9fb612deddc0aaac1f4a88495b27b073c50d1ab9cf178c38"
-    },
-    {
-      "displayName": "palmito",
-      "score": 168150,
-      "scoreParts": [
-        {
-          "type": "time",
-          "score": 168150,
-          "name": "Game Time"
-        },
-        {
-          "type": "time",
-          "score": 10664000,
-          "name": "Time after event start"
-        }
-      ],
-      "submissionTime": -1,
-      "profile": "https://data.ninjakiwi.com/btd6/users/9fbb44d98995fff34c17874e0b20e7769f0414e8c8108e30"
-    },
-    {
-      "displayName": "Player6682672",
-      "score": 168967,
-      "scoreParts": [
-        {
-          "type": "time",
-          "score": 168967,
-          "name": "Game Time"
-        },
-        {
-          "type": "time",
-          "score": 16753000,
-          "name": "Time after event start"
-        }
-      ],
-      "submissionTime": -1,
-      "profile": "https://data.ninjakiwi.com/btd6/users/9ced4383dbc0f8f74a41dd4a5673e670cf0615ed9741d16a"
-    },
-    {
-      "displayName": "Wilma",
-      "score": 169433,
-      "scoreParts": [
-        {
-          "type": "time",
-          "score": 169433,
-          "name": "Game Time"
-        },
-        {
-          "type": "time",
-          "score": 17069000,
-          "name": "Time after event start"
-        }
-      ],
-      "submissionTime": -1,
-      "profile": "https://data.ninjakiwi.com/btd6/users/9ce916898a97f9a31b4a8f1d5f76e276985548b89e12da30"
-    },
-    {
-      "displayName": "ShredderL5",
-      "score": 169967,
-      "scoreParts": [
-        {
-          "type": "time",
-          "score": 169967,
-          "name": "Game Time"
-        },
-        {
-          "type": "time",
-          "score": 3318000,
-          "name": "Time after event start"
-        }
-      ],
-      "submissionTime": -1,
-      "profile": "https://data.ninjakiwi.com/btd6/users/9fbd1589d790aaa51917de1a5877e270cb041fbccc10d030"
-    },
-    {
-      "displayName": "macaroni tony",
-      "score": 170567,
-      "scoreParts": [
-        {
-          "type": "time",
-          "score": 170567,
-          "name": "Game Time"
-        },
-        {
-          "type": "time",
-          "score": 8384000,
-          "name": "Time after event start"
-        }
-      ],
-      "submissionTime": -1,
-      "profile": "https://data.ninjakiwi.com/btd6/users/9fb8158ed892a8ac184b8c485e72e372980418b599468d6c"
-    },
-    {
-      "displayName": "Mace",
-      "score": 170967,
-      "scoreParts": [
-        {
-          "type": "time",
-          "score": 170967,
-          "name": "Game Time"
-        },
-        {
-          "type": "time",
-          "score": 12609000,
-          "name": "Time after event start"
-        }
-      ],
-      "submissionTime": -1,
-      "profile": "https://data.ninjakiwi.com/btd6/users/9ced13dad692f0a61810861d5d26e074cd011eb599468e3c"
-    },
-    {
-      "displayName": "Schiller",
-      "score": 171367,
-      "scoreParts": [
-        {
-          "type": "time",
-          "score": 171367,
-          "name": "Game Time"
-        },
-        {
-          "type": "time",
-          "score": 6813000,
-          "name": "Time after event start"
-        }
-      ],
-      "submissionTime": -1,
-      "profile": "https://data.ninjakiwi.com/btd6/users/9ce916da89c2afa11a14884d5621e470cd554ebacb14d06d"
-    },
-    {
-      "displayName": "cptawesome1128",
-      "score": 171850,
-      "scoreParts": [
-        {
-          "type": "time",
-          "score": 171850,
-          "name": "Game Time"
-        },
-        {
-          "type": "time",
-          "score": 4808000,
-          "name": "Time after event start"
-        }
-      ],
-      "submissionTime": -1,
-      "profile": "https://data.ninjakiwi.com/btd6/users/9ce91f82dec3aaf71e42dd480d74e323ce0615ba9e10d83f"
-    },
-    {
-      "displayName": "nomnextchr",
-      "score": 171900,
-      "scoreParts": [
-        {
-          "type": "time",
-          "score": 171900,
-          "name": "Game Time"
-        },
-        {
-          "type": "time",
-          "score": 13114000,
-          "name": "Time after event start"
-        }
-      ],
-      "submissionTime": -1,
-      "profile": "https://data.ninjakiwi.com/btd6/users/9fb942d88e97feac1d10864f5d70b324cb034fbb9a15d86c"
-    },
-    {
-      "displayName": "John Brick",
-      "score": 172217,
-      "scoreParts": [
-        {
-          "type": "time",
-          "score": 172217,
-          "name": "Game Time"
-        },
-        {
-          "type": "time",
-          "score": 11200000,
-          "name": "Time after event start"
-        }
-      ],
-      "submissionTime": -1,
-      "profile": "https://data.ninjakiwi.com/btd6/users/9ce942df8a92fbf610138b485621e77eca5049bb9a43d16b"
-    },
-    {
-      "displayName": "Sharky",
-      "score": 172217,
-      "scoreParts": [
-        {
-          "type": "time",
-          "score": 172217,
-          "name": "Game Time"
-        },
-        {
-          "type": "time",
-          "score": 14622000,
-          "name": "Time after event start"
-        }
-      ],
-      "submissionTime": -1,
-      "profile": "https://data.ninjakiwi.com/btd6/users/9fbc428bdc90adf34d11dd495f22ee73c9574cbe9f41d16e"
-    },
-    {
-      "displayName": "Placebo55",
-      "score": 172400,
-      "scoreParts": [
-        {
-          "type": "time",
-          "score": 172400,
-          "name": "Game Time"
-        },
-        {
-          "type": "time",
-          "score": 11404000,
-          "name": "Time after event start"
-        }
-      ],
-      "submissionTime": -1,
-      "profile": "https://data.ninjakiwi.com/btd6/users/9fbc46d88a97afa11c4b881a5c70b275c8511ab59811dd38"
-    },
-    {
-      "displayName": "Oorire",
-      "score": 172433,
-      "scoreParts": [
-        {
-          "type": "time",
-          "score": 172433,
-          "name": "Game Time"
-        },
-        {
-          "type": "time",
-          "score": 14528000,
-          "name": "Time after event start"
-        }
-      ],
-      "submissionTime": -1,
-      "profile": "https://data.ninjakiwi.com/btd6/users/9fb611de89c4fea11c41894a5876e325c8051ebdcc41dc3c"
-    },
-    {
-      "displayName": "g0nk",
-      "score": 172433,
-      "scoreParts": [
-        {
-          "type": "time",
-          "score": 172433,
-          "name": "Game Time"
-        },
-        {
-          "type": "time",
-          "score": 16198000,
-          "name": "Time after event start"
-        }
-      ],
-      "submissionTime": -1,
-      "profile": "https://data.ninjakiwi.com/btd6/users/9cb6168fde9ea8f61b108c425626e723cc554eb4cd15d13f"
-    },
-    {
-      "displayName": "coland",
-      "score": 172767,
-      "scoreParts": [
-        {
-          "type": "time",
-          "score": 172767,
-          "name": "Game Time"
-        },
-        {
-          "type": "time",
-          "score": 7750000,
-          "name": "Time after event start"
-        }
-      ],
-      "submissionTime": -1,
-      "profile": "https://data.ninjakiwi.com/btd6/users/9ce94189d995fdf41c45d9495921e77eca0619bdc819d83d"
-    },
-    {
-      "displayName": "Bumimi",
-      "score": 173183,
-      "scoreParts": [
-        {
-          "type": "time",
-          "score": 173183,
-          "name": "Game Time"
-        },
-        {
-          "type": "time",
-          "score": 9294000,
-          "name": "Time after event start"
-        }
-      ],
-      "submissionTime": -1,
-      "profile": "https://data.ninjakiwi.com/btd6/users/9fb610d9dbc5acf71f47891e0b26e222cd0d49b9ca16893b"
-    },
-    {
-      "displayName": "JohnBearSan",
-      "score": 173400,
-      "scoreParts": [
-        {
-          "type": "time",
-          "score": 173400,
-          "name": "Game Time"
-        },
-        {
-          "type": "time",
-          "score": 4452000,
-          "name": "Time after event start"
-        }
-      ],
-      "submissionTime": -1,
-      "profile": "https://data.ninjakiwi.com/btd6/users/9fb714da8a9ef0a31f4b8f1d5920b47ec95115e99a418a3d"
-    },
-    {
-      "displayName": "Player",
-      "score": 173400,
-      "scoreParts": [
-        {
-          "type": "time",
-          "score": 173400,
-          "name": "Game Time"
-        },
-        {
-          "type": "time",
-          "score": 4506000,
-          "name": "Time after event start"
-        }
-      ],
-      "submissionTime": -1,
-      "profile": "https://data.ninjakiwi.com/btd6/users/9cec1688dac5adf01d45de1a5922e67fcf564ce8ca138e38"
-    },
-    {
-      "displayName": "JollyZebras202",
-      "score": 173500,
-      "scoreParts": [
-        {
-          "type": "time",
-          "score": 173500,
-          "name": "Game Time"
-        },
-        {
-          "type": "time",
-          "score": 14076000,
-          "name": "Time after event start"
-        }
-      ],
-      "submissionTime": -1,
-      "profile": "https://data.ninjakiwi.com/btd6/users/9fbe12dadb9fffac1c44db1e0e70e576c45114be9b12de6e"
-    },
-    {
-      "displayName": "riceant",
-      "score": 173700,
-      "scoreParts": [
-        {
-          "type": "time",
-          "score": 173700,
-          "name": "Game Time"
-        },
-        {
-          "type": "time",
-          "score": 5064000,
-          "name": "Time after event start"
-        }
-      ],
-      "submissionTime": -1,
-      "profile": "https://data.ninjakiwi.com/btd6/users/9fb943d98b96f9f01d118c1f5c27b57299021fee9b11db6d"
-    },
-    {
-      "displayName": "lebulang",
-      "score": 173733,
-      "scoreParts": [
-        {
-          "type": "time",
-          "score": 173733,
-          "name": "Game Time"
-        },
-        {
-          "type": "time",
-          "score": 3496000,
-          "name": "Time after event start"
-        }
-      ],
-      "submissionTime": -1,
-      "profile": "https://data.ninjakiwi.com/btd6/users/9fb910dad9c0abf64e4a8c485d26e32699561abc9617d86a"
-    },
-    {
-      "displayName": "CLHornet",
-      "score": 174083,
-      "scoreParts": [
-        {
-          "type": "time",
-          "score": 174083,
-          "name": "Game Time"
-        },
-        {
-          "type": "time",
-          "score": 13967000,
-          "name": "Time after event start"
-        }
-      ],
-      "submissionTime": -1,
-      "profile": "https://data.ninjakiwi.com/btd6/users/9cb81682da92aba3114a8e4e5a77b577cc0d4bed9815dc6e"
-    },
-    {
-      "displayName": "ICS1LV4",
-      "score": 174400,
-      "scoreParts": [
-        {
-          "type": "time",
-          "score": 174400,
-          "name": "Game Time"
-        },
-        {
-          "type": "time",
-          "score": 6408000,
-          "name": "Time after event start"
-        }
-      ],
-      "submissionTime": -1,
-      "profile": "https://data.ninjakiwi.com/btd6/users/9fb71083da9eafac1a168e4e5d21b27ecd554eba9c13893b"
-    },
-    {
-      "displayName": "Whopperfoot",
-      "score": 174550,
-      "scoreParts": [
-        {
-          "type": "time",
-          "score": 174550,
-          "name": "Game Time"
-        },
-        {
-          "type": "time",
-          "score": 2948000,
-          "name": "Time after event start"
-        }
-      ],
-      "submissionTime": -1,
-      "profile": "https://data.ninjakiwi.com/btd6/users/9ceb11dad791f1a51141da430b71e770ce044fef9f45dc30"
-    },
-    {
-      "displayName": "totoro0924",
-      "score": 174650,
-      "scoreParts": [
-        {
-          "type": "time",
-          "score": 174650,
-          "name": "Game Time"
-        },
-        {
-          "type": "time",
-          "score": 6700000,
-          "name": "Time after event start"
-        }
-      ],
-      "submissionTime": -1,
-      "profile": "https://data.ninjakiwi.com/btd6/users/9cea118fd991fba24c148e185976e770990c1cb99f42da6b"
-    },
-    {
-      "displayName": "guoV",
-      "score": 174717,
-      "scoreParts": [
-        {
-          "type": "time",
-          "score": 174717,
-          "name": "Game Time"
-        },
-        {
-          "type": "time",
-          "score": 15312000,
-          "name": "Time after event start"
-        }
-      ],
-      "submissionTime": -1,
-      "profile": "https://data.ninjakiwi.com/btd6/users/9fba458ada93aaa11e17db1e5621b5229e0c48ea9c148d3a"
-    },
-    {
-      "displayName": "Lotusapfel",
-      "score": 174750,
-      "scoreParts": [
-        {
-          "type": "time",
-          "score": 174750,
-          "name": "Game Time"
-        },
-        {
-          "type": "time",
-          "score": 8398000,
-          "name": "Time after event start"
-        }
-      ],
-      "submissionTime": -1,
-      "profile": "https://data.ninjakiwi.com/btd6/users/9fb9168bdfc4acf11910864a5c22ee73cd574ce9ca168b3d"
-    },
-    {
-      "displayName": "CrownzTheMonki",
-      "score": 174800,
-      "scoreParts": [
-        {
-          "type": "time",
-          "score": 174800,
-          "name": "Game Time"
-        },
-        {
-          "type": "time",
-          "score": 12465000,
-          "name": "Time after event start"
-        }
-      ],
-      "submissionTime": -1,
-      "profile": "https://data.ninjakiwi.com/btd6/users/9fbc1ed98b96f1ac18458e435d76e677cb071fea9e438a38"
+      "profile": "https://data.ninjakiwi.com/btd6/users/9fb616ded997aaa01c43884d0a7ab4249e571aea9b438e69"
     }
   ],
   "model": {
